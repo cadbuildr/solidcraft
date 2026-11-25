@@ -771,6 +771,26 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "fc652a48c352aef3ea3aed32080501cf3ef6ed5da78602a020c991775b0aff04"
 
 [[package]]
+name = "cadbuildr-dag"
+version = "0.1.0"
+dependencies = [
+ "serde",
+ "serde_json",
+ "solidcore-record",
+ "solidcraft-geom",
+ "solidcraft-kernel",
+]
+
+[[package]]
+name = "cadbuildr-dag-wasm"
+version = "0.1.0"
+dependencies = [
+ "cadbuildr-dag",
+ "js-sys",
+ "wasm-bindgen",
+]
+
+[[package]]
 name = "cadmpeg-codec-freecad"
 version = "0.6.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
