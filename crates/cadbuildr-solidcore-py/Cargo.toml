@@ -1,0 +1,18 @@
+[package]
+name = "cadbuildr-solidcore-py"
+description = "Python binding: compile CADbuildr foundation designs with Solid Core, and read and write SolidCraft .sc design files"
+edition.workspace = true
+version = "0.1.0"
+license = "Apache-2.0"
+publish = false
+
+[lib]
+name = "_native"
+crate-type = ["cdylib"]
+
+[dependencies]
+cadbuildr-dag = { path = "../cadbuildr-dag" }
+solidcraft-kernel = { workspace = true }
+solidcraft-doc = { workspace = true }
+solidcraft-io = { workspace = true }
+pyo3 = { version = "0.25", features = ["extension-module", "abi3-py310"] }

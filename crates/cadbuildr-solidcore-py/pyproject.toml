@@ -1,0 +1,19 @@
+[build-system]
+requires = ["maturin>=1.7,<2"]
+build-backend = "maturin"
+
+[project]
+name = "cadbuildr-solidcore"
+version = "0.1.0"
+description = "Compile CADbuildr foundation designs with the Solid Core exact B-rep kernel, and read and write SolidCraft .sc design files"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+classifiers = ["Programming Language :: Rust", "Topic :: Multimedia :: Graphics :: 3D Modeling"]
+
+[project.optional-dependencies]
+foundation = ["cadbuildr-foundation"]
+
+[tool.maturin]
+python-source = "python"
+module-name = "cadbuildr_solidcore._native"
+features = ["pyo3/extension-module"]
